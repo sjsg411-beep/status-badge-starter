@@ -1,4 +1,0 @@
-{
-  "permissions": { "allow": ["Bash(*)"], "deny": [], "ask": [] },
-  "networkPolicy": "allow-all"
-}
